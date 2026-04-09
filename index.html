@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Mohammad Farhan Khan — Computational Biology & Bioinformatics</title>
+  <meta name="description"
+    content="Portfolio of Mohammad Farhan Khan — M.Sc. in Computational Biology, Systems Biology & Bioinformatics at Jamia Hamdard, New Delhi. Aspiring researcher in AI-driven drug discovery and translational bioinformatics." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- INTERACTIVE PARTICLE BACKGROUND -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- DNA Watermark -->
+  <div class="dna-wrap" aria-hidden="true">
+    <svg viewBox="0 0 120 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#00ffa3" stroke-width="1.3" opacity=".7">
+        <path d="M30 0Q90 75 30 150Q-30 225 30 300Q90 375 30 450Q-30 525 30 600Q90 675 30 750Q-30 825 30 900" />
+        <path d="M90 0Q30 75 90 150Q150 225 90 300Q30 375 90 450Q150 525 90 600Q30 675 90 750Q150 825 90 900" />
+      </g>
+      <g stroke="#00c4ff" stroke-width=".5" opacity=".3">
+        <line x1="42" y1="38" x2="78" y2="38" /><line x1="35" y1="75" x2="85" y2="75" />
+        <line x1="42" y1="112" x2="78" y2="112" /><line x1="52" y1="150" x2="68" y2="150" />
+        <line x1="35" y1="188" x2="85" y2="188" /><line x1="42" y1="225" x2="78" y2="225" />
+        <line x1="52" y1="262" x2="68" y2="262" /><line x1="35" y1="300" x2="85" y2="300" />
+        <line x1="42" y1="338" x2="78" y2="338" /><line x1="52" y1="375" x2="68" y2="375" />
+        <line x1="35" y1="412" x2="85" y2="412" /><line x1="42" y1="450" x2="78" y2="450" />
+        <line x1="52" y1="488" x2="68" y2="488" /><line x1="35" y1="525" x2="85" y2="525" />
+        <line x1="42" y1="562" x2="78" y2="562" /><line x1="52" y1="600" x2="68" y2="600" />
+        <line x1="35" y1="638" x2="85" y2="638" /><line x1="42" y1="675" x2="78" y2="675" />
+        <line x1="52" y1="712" x2="68" y2="712" /><line x1="35" y1="750" x2="85" y2="750" />
+        <line x1="42" y1="788" x2="78" y2="788" /><line x1="52" y1="825" x2="68" y2="825" />
+      </g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-150;0,0" dur="22s"
+        repeatCount="indefinite" />
+    </svg>
+  </div>
+
+  <div class="container">
+
+    <!-- ═══ NAV ═══ -->
+    <nav class="nav" id="nav">
+      <a href="#hero" class="logo">Farhan<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- ═══ 001 · HERO ═══ -->
+    <section class="sec hero" id="hero">
+      <span class="sec-num">001</span>
+      <div class="hero-tag"><span class="dot"></span> Computational Biology · Systems Biology · Bioinformatics</div>
+      <h1>Mohammad Farhan <span class="g">Khan</span></h1>
+      <p class="hero-sub">I'm a <span id="typed-role" style="color:var(--neon); font-weight:600;">Computational Biologist</span> — aspiring to leverage AI and computational biology for drug discovery, early disease diagnosis, and agricultural sustainability.</p>
+      <div class="hero-chip"><span class="dot"></span> Available</div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-p">View Projects ↓</a>
+        <a href="Farhan CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-o">View CV →</a>
+      </div>
+      <div class="hero-loc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" /><circle cx="12" cy="10" r="3" />
+        </svg>
+        New Delhi, India
+      </div>
+    </section>
+
+    <!-- ═══ 002 · ABOUT ═══ -->
+    <section class="sec" id="about">
+      <span class="sec-num">002</span>
+      <span class="sec-tag">// who I am</span>
+      <h2 class="sec-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>Dedicated <strong>Master of Science</strong> student at <strong>Jamia Hamdard</strong> specializing in Biomathematics, Bioinformatics, and Computational Biology. I possess a strong technical foundation in Python, R, Java, and Perl, coupled with expertise in industry-standard tools like Pymol, FASTA, and BLAST.</p>
+          <p>Based in New Delhi, I combine analytical rigor with practical skills in Project Management and Microsoft Excel to streamline complex biological data workflows. I am an effective communicator, skilled in delivering technical presentations that translate computational findings into meaningful biological insights. I am committed to leveraging my multidisciplinary training to contribute to innovative research and data-driven solutions in the bioinformatics field.</p>
+          <p>I aspire to pursue a <strong>Ph.D. or applied research role</strong> in biotechnology or healthcare, focusing on translational research using computational biology and AI for drug discovery, early disease diagnosis, and agricultural sustainability.</p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat glow-card">
+            <div class="stat-n">2+</div>
+            <div class="stat-l">Years Research</div>
+          </div>
+          <div class="stat glow-card">
+            <div class="stat-n">4+</div>
+            <div class="stat-l">Projects</div>
+          </div>
+          <div class="stat glow-card">
+            <div class="stat-n">2</div>
+            <div class="stat-l">Degrees</div>
+          </div>
+          <div class="stat glow-card">
+            <div class="stat-n">1</div>
+            <div class="stat-l">Review Paper</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 003 · SKILLS ═══ -->
+    <section class="sec" id="skills">
+      <span class="sec-num">003</span>
+      <span class="sec-tag">// competencies</span>
+      <h2 class="sec-title">Skills & <span class="accent">Tools</span></h2>
+      <div class="skills-grid">
+        <div class="sk glow-card reveal">
+          <h4>Programming Languages</h4>
+          <div class="sk-tags">
+            <span>Python</span><span>R</span><span>Java</span><span>Perl</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="sk glow-card reveal">
+          <h4>Bioinformatics Tools</h4>
+          <div class="sk-tags">
+            <span>Pymol</span><span>FASTA</span><span>BLAST</span><span>Molecular Docking</span><span>Sequence Alignment</span><span>Protein Structure Prediction</span><span>Genome Annotation</span>
+          </div>
+        </div>
+        <div class="sk glow-card reveal">
+          <h4>Data & Lab Techniques</h4>
+          <div class="sk-tags">
+            <span>Proteomic Datasets</span><span>Transcriptomic Datasets</span><span>Genomic Datasets</span><span>Chromatography</span><span>PCR</span><span>Cell Culture</span>
+          </div>
+        </div>
+        <div class="sk glow-card reveal">
+          <h4>Software & Soft Skills</h4>
+          <div class="sk-tags">
+            <span>Microsoft Office</span><span>Microsoft Excel</span><span>Communication</span><span>Presentations</span><span>Project Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 004 · EDUCATION ═══ -->
+    <section class="sec" id="education">
+      <span class="sec-num">003</span>
+      <span class="sec-tag">// academic path</span>
+      <h2 class="sec-title">Education</h2>
+      <div class="timeline reveal">
+        <div class="tl-item current">
+          <span class="tl-badge">Current</span>
+          <h4>M.Sc — Computational Biology, Systems Biology & Bioinformatics</h4>
+          <span class="tl-period">2024 – 2026</span>
+          <span class="tl-school">Jamia Hamdard University, New Delhi</span>
+          <p>Specialising in computational approaches to biological data — including molecular docking, sequence alignment, protein structure prediction, genome annotation, and AI-driven drug discovery.</p>
+        </div>
+        <div class="tl-item">
+          <h4>B.Sc — Botany (Hons.)</h4>
+          <span class="tl-period">2021 – 2024</span>
+          <span class="tl-school">Jamia Hamdard University, New Delhi</span>
+          <p>Foundation in plant sciences, molecular biology, biochemistry, and genetics. Coursework in biostatistics,
+            ecology, and introductory programming established the groundwork for computational biology.</p>
+        </div>
+      </div>
+      <div class="lang-row reveal">
+        <span class="lang-pill">🌐 English</span>
+        <span class="lang-pill">🌐 Hindi</span>
+      </div>
+    </section>
+
+    <!-- ═══ 005 · PROJECTS ═══ -->
+    <section class="sec" id="projects">
+      <span class="sec-num">004</span>
+      <span class="sec-tag">// selected work</span>
+      <h2 class="sec-title">Research & <span class="accent">Projects</span></h2>
+      <div class="proj-grid">
+        <div class="proj glow-card reveal">
+          <div class="proj-type">Academic Project</div>
+          <h4>Bioinformatics Analysis Project</h4>
+          <p>Utilized R, Python, and Perl to analyze biological datasets and visualize molecular structures. Implemented BLAST searches and FASTA sequence alignments for genomic research.</p>
+          <div class="proj-tags"><span>R</span><span>Python</span><span>Perl</span><span>BLAST</span><span>FASTA</span></div>
+        </div>
+        <div class="proj glow-card reveal">
+          <div class="proj-type">Academic Project</div>
+          <h4>Molecular Modeling & Annotation</h4>
+          <p>Conducted molecular docking studies to predict protein-ligand interactions and binding affinities. Built pipelines for protein structure modeling and genome annotation.</p>
+          <div class="proj-tags"><span>Molecular Docking</span><span>Protein Modeling</span><span>Genome Annotation</span></div>
+        </div>
+        <div class="proj glow-card reveal">
+          <div class="proj-type">Research & Seminars</div>
+          <h4>Personalized Medicine Review</h4>
+          <p>Co-authoring a review paper on Personalized Medicine, exploring its applications and computational methodologies in modern healthcare.</p>
+          <div class="proj-tags"><span>Personalized Medicine</span><span>AI</span><span>Review Paper</span></div>
+        </div>
+        <div class="proj glow-card reveal">
+          <div class="proj-type">Research & Seminars</div>
+          <h4>Conferences & Seminars</h4>
+          <p>Attended academic seminars and conferences focusing on Artificial Intelligence, Machine Learning, Drug Discovery, and Personalized Medicine.</p>
+          <div class="proj-tags"><span>Seminars</span><span>AI</span><span>Machine Learning</span><span>Drug Discovery</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ 007 · CONTACT ═══ -->
+    <section class="sec" id="contact">
+      <span class="sec-num">005</span>
+      <span class="sec-tag">// get in touch</span>
+      <h2 class="sec-title">Contact</h2>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <p>Interested in collaboration, research opportunities, or just want to discuss bioinformatics? Feel free to
+            reach out through any channel below or drop a message via the form.</p>
+          <ul class="c-links">
+            <li><a href="mailto:farhanjh1124@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>farhanjh1124@gmail.com</a></li>
+            <li><a href="tel:+919142258537"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                </svg>+91 9142258537</a></li>
+            <li><a href="https://linkedin.com/in/farhan-khan-5432bb369" target="_blank"><svg viewBox="0 0 24 24"
+                  fill="currentColor">
+                  <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z" />
+                </svg>LinkedIn</a></li>
+            <li><a href="https://github.com/farhan" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3" />
+                </svg>GitHub</a></li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm" action="https://formsubmit.co/ajax/farhanjh1124@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from Portfolio Website">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none">
+          <input type="text" name="name" placeholder="Your Name" required id="fName" />
+          <input type="email" name="email" placeholder="Your Email" required id="fEmail" />
+          <textarea name="message" placeholder="Your Message" required id="fMsg"></textarea>
+          <button type="submit" class="btn btn-p" id="submitBtn">Send Message →</button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 <span>Farhan Khan</span> — Crafted with precision from New Delhi. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
